@@ -17,9 +17,9 @@ public class Main {
 
         ShoppingCart shoppingCart = new ShoppingCart(foods);
 
-        shoppingCart.getPriceWithoutDiscount();
-        shoppingCart.getPriceWithDiscount();
-        shoppingCart.getPriceVegetablesProductsWithoutDiscount();
+        System.out.println("Цена всей корзины без скидки: " + shoppingCart.getPriceWithoutDiscount());
+        System.out.println("Цена всей корзины с учётом скидки: " + shoppingCart.getPriceWithDiscount());
+        System.out.println("Цена всех овощей в корзине: " + shoppingCart.getPriceVegetablesProductsWithoutDiscount());
 
 
 
